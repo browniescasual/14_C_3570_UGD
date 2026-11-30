@@ -90,7 +90,7 @@ class Lecturer {
   }
 }
 
-// --- Skenario Pengujian ---
+
 const platform = new CoursePlatform("Pemrograman Web");
 
 const ani = new Student("Ani");
